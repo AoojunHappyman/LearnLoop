@@ -60,7 +60,7 @@ export function CoursePage() {
       <div className="spaced">
         <small>เส้นทางการเรียน</small>
         <h2>บทเรียนในวิชานี้</h2>
-        <p>ทบทวนก่อนสอบไฟนอล บทละ 10 โจทย์</p>
+        <p>บทละ 10 โจทย์ เรียงจากง่าย 3 ข้อ · กลาง 3 ข้อ · ยาก 4 ข้อ</p>
       </div>
       <div className="list">
         {modules.map((m) => {
@@ -74,7 +74,7 @@ export function CoursePage() {
                   <strong>{m.title}</strong>
                   <p>{m.summary}</p>
                   <div className="metadata">
-                    {items[0].difficulty} · {n}/{items.length} ข้อ ·{' '}
+                    ง่าย–กลาง–ยาก · {n}/{items.length} ข้อ ·{' '}
                     {n === items.length
                       ? 'เรียนจบแล้ว'
                       : n

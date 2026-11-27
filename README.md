@@ -8,7 +8,7 @@
 
 | ชั้นปี | รายวิชา | เนื้อหาที่เปิดใช้งาน |
 | --- | --- | --- |
-| Year 1 | ITDS120 — Fundamentals of Programming | โจทย์เขียน Python 5 บท บทละ 10 ข้อ รวม 50 ข้อ พร้อม Syntax Cheatsheet และข้อสอบเตรียมไฟนอล 20 ข้อ / 60 นาที |
+| Year 1 | ITDS120 — Fundamentals of Programming | โจทย์เขียน Python 5 บท บทละ 10 ข้อ รวม 50 ข้อ (แต่ละบท: ง่าย 3 / กลาง 3 / ยาก 4) พร้อม Syntax Cheatsheet และข้อสอบเตรียมไฟนอล 20 ข้อ / 60 นาที |
 | Year 1 | ITDS113 — Mathematics and Statistics Foundation for Digital Science and Technology | ข้อสอบปรนัยแยก 6 บท บทละ 20 ข้อ / 40 นาที และชุดเตรียมไฟนอลแยกต่างหาก 50 ข้อ / 100 นาที |
 | Year 2 | ITDS231 — Computer Networks | สรุปเตรียมไฟนอล ข้อสอบแยก 6 หัวข้อ หัวข้อละ 20 ข้อ / 40 นาที และชุดเตรียมไฟนอล 20 ข้อ / 40 นาที พร้อมเครื่องมือทดลองเครือข่าย |
 | Year 2 | ITDS241 — Web Technologies and Application | กำลังจะเปิด |
